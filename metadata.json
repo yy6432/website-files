@@ -1,0 +1,6 @@
+{
+  "name": "三訊電腦 韋冠科技",
+  "description": "專業電腦維修與資訊整合專家",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
